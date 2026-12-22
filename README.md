@@ -5,4 +5,8 @@ Hamuru dök, waffle'ı pişir, sos ve malzemeleri ekle, müşterilere zamanında
 
 Oyna: https://dilatilla00.github.io/waffle-sokagi/
 
-Görseller: [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT lisansı, bkz. `img/LICENSE-fluent-emoji.txt`). Diğer çizimler oyunun içinde SVG olarak yer alır.
+- 20 bölüm, 8 tarif, 10 farklı müşteri, 6 mutfak geliştirmesi
+- Telefonda ve bilgisayarda çalışır, kurulum gerekmez
+- `index.html` oyunun tamamı, `g/` klasörü 3D görseller
+
+Görseller bu oyun için 3D modellenip render edildi. Yazı tipi: [Baloo 2](https://fonts.google.com/specimen/Baloo+2) (Google Fonts).
