@@ -5,8 +5,9 @@ Hamuru dök, waffle'ı pişir, sos ve malzemeleri ekle, müşterilere zamanında
 
 Oyna: https://dilatilla00.github.io/waffle-sokagi/
 
-- 20 bölüm, 8 tarif, 10 farklı müşteri, 6 mutfak geliştirmesi
-- Seri, ek görevler, VIP müşteriler, güçlendiriciler, dükkân temaları, başarılar ve günlük hediye
+- 100 bölüm, 5 harita (Waffle Sokağı, Sahil, Sonbahar Parkı, Kış Köyü, Gece Çarşısı)
+- 34 tarif, 5 sos, 10 malzeme, 10 farklı müşteri, 6 mutfak geliştirmesi
+- Seri, ek görevler, özel günler, VIP müşteriler, güçlendiriciler, dükkân temaları, başarılar ve günlük hediye
 - Animasyonlu mutfak ve müşteriler: hamur ve soslar dökülür, malzemeler tek tek dizilir, müşteriler yürüyerek gelir
 - Telefonda ve bilgisayarda çalışır, kurulum gerekmez
 - `index.html` oyunun tamamı, `g/` klasörü 3D görseller
